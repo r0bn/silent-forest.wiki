@@ -80,3 +80,28 @@ Wiederholende Funktionen
     * aktulisiert ggf. spielstand
   * get_global_status()
     * Wird im Rekations Bereich aufgerufen, draus dann ein Paket und versendet
+
+
+### Konzept 4
+
+main.cpp
+
+* readRadio
+  * paket paket payload
+  * if hill
+    * if type = 2
+      * hill.doSomenthing()
+  * if player
+  * if king
+
+* readXbee
+
+
+* game status in der classe
+* PlayerClass (player verwendet nur playerClass)
+  * globale spielstände für anzeigen
+
+* HillClass
+* KingClass
+
+* 2 Teams
